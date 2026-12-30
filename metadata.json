@@ -1,0 +1,6 @@
+{
+  "name": "Vigie",
+  "description": "Copilote IA tactique pour les jeux vidéo : stratégies de boss, builds méta, guides sans spoil, analyse de captures d'écran et checklists de progression.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

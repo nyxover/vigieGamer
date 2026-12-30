@@ -1,0 +1,191 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Bricolage Grotesque", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "DM Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+}
+
+@layer base {
+  html,
+  body,
+  #root {
+    height: 100%;
+  }
+
+  body {
+    font-family: var(--font-sans);
+    background-color: #0b0d11;
+    color: #f1f5f9;
+    letter-spacing: 0.008em;
+  }
+
+  h1,
+  h2,
+  h3,
+  .font-display {
+    font-family: var(--font-display);
+  }
+}
+
+/* Custom subtle scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(148, 163, 184, 0.18);
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(148, 163, 184, 0.32);
+}
+
+/* Editorial markdown prose styles for copilot responses */
+.vigie-prose {
+  font-size: 0.95rem;
+  line-height: 1.68;
+  color: #e2e8f0;
+  max-width: 72ch;
+}
+
+.vigie-prose > *:first-child {
+  margin-top: 0;
+}
+
+.vigie-prose > *:last-child {
+  margin-bottom: 0;
+}
+
+.vigie-prose h1,
+.vigie-prose h2,
+.vigie-prose h3,
+.vigie-prose h4 {
+  font-family: var(--font-display);
+  color: #f8fafc;
+  font-weight: 600;
+  letter-spacing: -0.015em;
+  margin-top: 1.35em;
+  margin-bottom: 0.55em;
+}
+
+.vigie-prose h2 {
+  font-size: 1.18rem;
+  padding-bottom: 0.3em;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.07);
+}
+
+.vigie-prose h3 {
+  font-size: 1.02rem;
+}
+
+.vigie-prose p {
+  margin-top: 0.7em;
+  margin-bottom: 0.7em;
+}
+
+.vigie-prose strong {
+  color: #f8fafc;
+  font-weight: 600;
+}
+
+.vigie-prose em {
+  color: #cbd5e1;
+}
+
+.vigie-prose ul,
+.vigie-prose ol {
+  margin-top: 0.65em;
+  margin-bottom: 0.75em;
+  padding-left: 1.35em;
+}
+
+.vigie-prose ul {
+  list-style-type: disc;
+}
+
+.vigie-prose ol {
+  list-style-type: decimal;
+}
+
+.vigie-prose li {
+  margin-top: 0.32em;
+  margin-bottom: 0.32em;
+  padding-left: 0.15em;
+}
+
+.vigie-prose li::marker {
+  color: #f59e0b;
+}
+
+.vigie-prose blockquote {
+  margin: 0.9em 0;
+  padding: 0.7em 1em;
+  background-color: #141922;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 0.5rem;
+  color: #cbd5e1;
+}
+
+.vigie-prose code {
+  font-family: var(--font-mono);
+  font-size: 0.84em;
+  background-color: rgba(255, 255, 255, 0.07);
+  color: #fde68a;
+  padding: 0.14em 0.38em;
+  border-radius: 0.28rem;
+}
+
+.vigie-prose pre {
+  margin: 0.9em 0;
+  padding: 0.9em 1em;
+  background-color: #0e1218;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 0.5rem;
+  overflow-x: auto;
+}
+
+.vigie-prose pre code {
+  background: transparent;
+  color: #e2e8f0;
+  padding: 0;
+}
+
+.vigie-prose table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 0.9em 0;
+  font-size: 0.875rem;
+  font-variant-numeric: tabular-nums;
+}
+
+.vigie-prose th,
+.vigie-prose td {
+  text-align: left;
+  padding: 0.55em 0.75em;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.vigie-prose th {
+  font-weight: 600;
+  color: #f8fafc;
+  background-color: rgba(255, 255, 255, 0.03);
+}
+
+.vigie-prose a {
+  color: #fbbf24;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.vigie-prose hr {
+  border: none;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+  margin: 1.15em 0;
+}
